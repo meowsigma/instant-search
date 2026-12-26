@@ -1,0 +1,22 @@
+{
+  "search.placeholder": "Search files or paths...",
+  "search.hint.title": "Instant PC + live home search",
+  "search.hint.body": "Type 2+ chars or paste any path. Uses plocate PC-wide and low-priority live fd in ~ so new files appear immediately.",
+  "search.empty": "No files matching \"%1\"",
+  "search.searching": "Searching...",
+  "search.hidden.on": "Hidden: on",
+  "search.hidden.auto": "Hidden: auto",
+  "search.hidden.off": "Hidden: off",
+  "search.tag.direct": "exact",
+  "search.tag.live": "live",
+  "search.tag.index": "index",
+  "search.status.count": {
+    "one": "%1 result",
+    "other": "%1 results"
+  },
+  "search.status.updating": "%1 (updating live…)",
+  "search.action.folder": "Show in folder (Ctrl+Enter)",
+  "search.action.copy": "Copy path (Ctrl+C)",
+  "search.copied": "Copied path",
+  "search.keys": "Enter: open  ·  Ctrl+Enter: folder  ·  Tab: drill in  ·  Ctrl+C: copy  ·  Ctrl+H: hidden  ·  Esc: close"
+}

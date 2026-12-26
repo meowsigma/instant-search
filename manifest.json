@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "meowsigma.instant-search",
+  "name": "Instant Search",
+  "version": "1.0.0",
+  "author": "meowsigma",
+  "license": "MIT",
+  "description": "Zero-daemon instant file search overlay for Omarchy combining direct path probing, plocate, and low-priority live fd.",
+  "kinds": [
+    "overlay"
+  ],
+  "keepLoaded": false,
+  "entryPoints": {
+    "overlay": "FileSearch.qml"
+  }
+}
